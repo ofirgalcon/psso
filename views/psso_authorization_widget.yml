@@ -1,0 +1,17 @@
+type: button
+widget_id: psso_authorization-widget
+api_url: /module/psso/get_button_widget/authorization_enabled
+i18n_title: psso.authorization_enabled
+i18n_tooltip: "Authorization enabled status. Red: authorization disabled, Green: authorization enabled."
+listing_link: /show/listing/psso/psso
+icon: fa-shield
+buttons:
+  - label: no
+    i18n_label: no
+    class: btn-danger
+    search_component: authorization_no
+  - label: yes
+    i18n_label: yes
+    class: btn-success
+    search_component: authorization_yes
+

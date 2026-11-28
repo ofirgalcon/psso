@@ -1,0 +1,17 @@
+type: button
+widget_id: psso_user_state-widget
+api_url: /module/psso/get_user_state_widget
+i18n_title: psso.user_state
+i18n_tooltip: "User state. Green: Normal state, Yellow: other states."
+listing_link: /show/listing/psso/psso
+icon: fa-user
+buttons:
+  - label: normal
+    i18n_label: psso.normal
+    class: btn-success
+    search_component: user_state_normal
+  - label: other
+    i18n_label: psso.other
+    class: btn-warning
+    search_component: user_state_other
+

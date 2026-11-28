@@ -1,0 +1,23 @@
+icon: fa-user-shield
+client_tabs:
+    psso-tab:
+        view: psso_tab
+        i18n: psso.psso
+listings:
+    psso:
+        view: psso_listing
+        i18n: psso.psso
+reports:
+    psso_report:
+        view: psso_report
+        i18n: psso.report
+widgets:
+    psso_registration:
+        view: psso_registration_widget
+    psso_token_status:
+        view: psso_token_status_widget
+    psso_authorization:
+        view: psso_authorization_widget
+    psso_user_state:
+        view: psso_user_state_widget
+

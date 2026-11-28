@@ -1,0 +1,17 @@
+type: button
+widget_id: psso_token_status-widget
+api_url: /module/psso/get_button_widget/token_expired
+i18n_title: psso.token_expired
+i18n_tooltip: "Yellow: SSO token expired. Green: valid."
+listing_link: /show/listing/psso/psso
+icon: fa-clock-o
+buttons:
+  - label: yes
+    i18n_label: yes
+    class: btn-warning
+    search_component: token_expired_yes
+  - label: no
+    i18n_label: no
+    class: btn-success
+    search_component: token_expired_no
+

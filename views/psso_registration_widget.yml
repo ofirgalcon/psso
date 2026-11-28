@@ -1,0 +1,17 @@
+type: button
+widget_id: psso_registration-widget
+api_url: /module/psso/get_button_widget/registration_completed
+i18n_title: psso.registration_completed
+i18n_tooltip: "Red: registration incomplete. Green: registered."
+listing_link: /show/listing/psso/psso
+icon: fa-check-circle
+buttons:
+  - label: no
+    i18n_label: no
+    class: btn-danger
+    search_component: registration_no
+  - label: yes
+    i18n_label: yes
+    class: btn-success
+    search_component: registration_yes
+

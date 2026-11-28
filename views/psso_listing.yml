@@ -1,0 +1,28 @@
+i18n_title: psso.psso
+js_link: module/psso/js/psso
+not_null_column: registration_completed
+table:
+  - column: machine.computer_name
+    i18n_header: listing.computername
+    formatter: clientDetail
+    tab_link: psso-tab
+  - column: reportdata.serial_number
+    i18n_header: serial
+  - {i18n_header: username, column: reportdata.long_username}
+  - {i18n_header: psso.registration_completed, column: psso.registration_completed, formatter: formatPSSOBoolean, filter: psso_registration_filter}
+  - {i18n_header: psso.authorization_enabled, column: psso.authorization_enabled, formatter: formatPSSOBoolean, filter: psso_authorization_filter}
+  - {i18n_header: psso.token_expired, column: psso.token_expired, formatter: formatPSSOTokenExpired, filter: psso_token_expired_filter}
+  - {i18n_header: psso.token_expiration, column: psso.token_expiration, formatter: formatPSSODate}
+  - {i18n_header: psso.token_received, column: psso.token_received, formatter: formatPSSODate}
+  - {i18n_header: psso.issuer, column: psso.issuer}
+  - {i18n_header: psso.user_state, column: psso.user_state, formatter: formatPSSOUserState, filter: psso_user_state_filter}
+  - {i18n_header: psso.login_type, column: psso.login_type, formatter: formatPSSOLoginType}
+  - {i18n_header: psso.last_login_date, column: psso.last_login_date, formatter: formatPSSODate}
+  - {i18n_header: psso.login_policy, column: psso.login_policy, formatter: formatPSSOPolicy}
+  - {i18n_header: psso.filevault_policy, column: psso.filevault_policy, formatter: formatPSSOPolicy}
+  - {i18n_header: psso.unlock_policy, column: psso.unlock_policy, formatter: formatPSSOPolicy}
+  - {i18n_header: psso.auth_grace_period_start, column: psso.auth_grace_period_start, formatter: formatPSSODate}
+  - {i18n_header: psso.last_encryption_key_change, column: psso.last_encryption_key_change, formatter: formatPSSODate}
+  - {i18n_header: psso.offline_grace_period, column: psso.offline_grace_period}
+  - {i18n_header: psso.require_auth_grace_period, column: psso.require_auth_grace_period}
+
